@@ -1,0 +1,61 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background - matching slate-950 -->
+  <rect width="1200" height="630" fill="#0f172a"/>
+  
+  <!-- Decorative gradient overlay -->
+  <rect width="1200" height="630" fill="url(#gradient)"/>
+  
+  <!-- Main card container -->
+  <rect x="200" y="115" width="800" height="400" rx="24" fill="#1e293b" fill-opacity="0.9" stroke="#334155" stroke-width="2"/>
+  
+  <!-- Calculator icon/logo on the left -->
+  <g transform="translate(280, 200)">
+    <!-- Calculator body -->
+    <rect x="0" y="0" width="120" height="144" rx="12" fill="#0f172a"/>
+    <rect x="0" y="0" width="120" height="144" rx="12" stroke="#38bdf8" stroke-width="3"/>
+    
+    <!-- Calculator display -->
+    <rect x="12" y="12" width="96" height="36" rx="6" fill="#1e293b"/>
+    <rect x="12" y="12" width="96" height="36" rx="6" stroke="#38bdf8" stroke-width="2" opacity="0.6"/>
+    
+    <!-- Display lines -->
+    <line x1="18" y1="22" x2="102" y2="22" stroke="#38bdf8" stroke-width="2" opacity="0.8"/>
+    <line x1="18" y1="34" x2="90" y2="34" stroke="#38bdf8" stroke-width="2" opacity="0.6"/>
+    
+    <!-- Button rows -->
+    <circle cx="24" cy="60" r="10" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+    <circle cx="48" cy="60" r="10" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+    <circle cx="72" cy="60" r="10" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+    <circle cx="96" cy="60" r="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2" opacity="0.7"/>
+    
+    <circle cx="24" cy="84" r="10" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+    <circle cx="48" cy="84" r="10" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+    <circle cx="72" cy="84" r="10" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+    <circle cx="96" cy="84" r="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2" opacity="0.7"/>
+    
+    <circle cx="24" cy="108" r="10" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+    <circle cx="48" cy="108" r="10" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+    <circle cx="72" cy="108" r="10" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+    <circle cx="96" cy="108" r="10" fill="#38bdf8" fill-opacity="0.2" stroke="#38bdf8" stroke-width="2.5"/>
+    
+    <rect x="12" y="126" width="42" height="12" rx="4" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+    <circle cx="72" cy="132" r="10" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+    <circle cx="96" cy="132" r="10" fill="#38bdf8" fill-opacity="0.3" stroke="#38bdf8" stroke-width="2.5"/>
+  </g>
+  
+  <!-- Title and description -->
+  <text x="460" y="280" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="700" fill="#f1f5f9">Position Size Calculator</text>
+  <text x="460" y="340" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="400" fill="#94a3b8">Calculate optimal position size for your trades</text>
+  <text x="460" y="380" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="400" fill="#64748b">Manage risk • Determine shares • Smart trading</text>
+  
+  <!-- Accent line -->
+  <rect x="460" y="410" width="200" height="4" rx="2" fill="#38bdf8"/>
+  
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+</svg>
